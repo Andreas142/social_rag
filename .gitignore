@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated database (rebuilt from posts.json by ingest.py)
+data/
+
+# Secrets
+.env
+
+# OS / Editor
+.DS_Store
+.vscode/
